@@ -127,3 +127,15 @@
   The private PCSX2's Pad1 now has the user's XInput pad AND the keyboard keys (both lines per button;
   backup of the old ini in the session scratchpad); OutputMuted set back to false for the user - set true
   before hidden test runs.
+
+## 2026-12-22 (night) - v1.0 released
+- User: "release to github please". Pushed to https://github.com/shadwolf-labs/evabatorchestra-ps2-en (main)
+  and published release v1.0 with the patch (SHA-256 checked against the upload) and README.txt.
+- Before pushing: font path in script/pictures.json made relative (pics.py resolves it from the project
+  folder), personal folder paths removed from CLAUDE.md and GLOSSARY.md, README notes the Windows fonts.
+- Cleanup (user: "clean up any old unneeded files but keep the patched image"): deleted all test screenshot
+  folders in captures/ (the ones cited above as proof are gone; README screenshots are in screenshots/),
+  the 32 PCSX2 save states from test runs (all from old builds), and build leftovers/previews in work/
+  (rebuilt by build.py). Kept: test_j.iso, the .chd and work/ original .iso, work/pack, PACKALL.DAT,
+  SLPM_667.63, audio/battle, dis.txt, the Whisper results, work/release, the PCSX2 copy and memory card.
+- Next step: none planned; fixes from play reports go into v1.1 (tools/release.py v1.1).
