@@ -1,0 +1,474 @@
+#clip	japanese	english	note
+ask_14_005	あんた、まだ知らないの!? 参号機にはね--	You still don't know?! The pilot of Unit-03 is--	
+ask_14_006	ちっ!	Damn!	
+ask_23_008	それが作戦って呼べるわけ?	And you call that a plan?	
+ask_23_010	無茶言ってくれるわね。でも、やってやるわ!	That's asking a lot. But I'll do it!	
+ask_33_008	それが作戦って呼べるわけ?	And you call that a plan?	
+ask_33_010	無茶言ってくれるわね。でも、やってやるわ!	That's asking a lot. But I'll do it!	
+ask_37_008	さぁ、もう一仕事いくわよ	All right, one more job to do.	
+ask_37_009	私と弐号機が一緒なら、何も怖いものなんてない	As long as I'm with Unit-02,|there's nothing to be afraid of.	
+ask_37_010	そうでしょ? ……ママ	Isn't that right...? Mama.	
+ask_38_001	さすがに9機相手は疲れたわね	Nine of them at once... Even I'm worn out.	
+ask_38_003	まだケリがついてなかったの?	You still haven't settled that?	
+ask_38_005	ったく、だらしないわね、ファーストも。わかった、すぐに向かうわ	Geez, Wondergirl's so useless...|Fine, I'm on my way.	
+ask_38_007	了解!	Roger!	
+ask_awake_001	ここからが本番よ!	Now it gets serious!	
+ask_awake_002	どっからでもかかってきなさい!	Come at me any way you like!	
+ask_awake_003	負ける気がしないわ!	There's no way I can lose!	
+ask_ex2_001	とっておき!	My trump card!	
+ask_ex2_002	必殺!	Finishing move!	
+ask_ex2_004	(エースティック?)		unsure: 1.2 s shout; models heard エーステ / エースティック / エーッシェー, no clear word (maybe an attack name or German) - listen; no subtitle for now
+ask_ex_001	観念しなさい!	Give it up already!	
+ask_ex_002	あったれー!	Take this!	
+ask_ex_003	残念だったわね	Too bad for you.	
+ask_ex_004	切り刻んであげるわ!	I'll cut you to pieces!	
+ask_ex_005	恨むなら弱い自分を恨みなさい!	Blame yourself for being so weak!	
+ask_ex_006	ここで終わりよ!	This is where it ends!	
+ask_ex_007	これで最後!	This finishes it!	
+ask_lose_001	この私が、負けるなんて!	Me, lose?! It can't be!	
+ask_lose_002	負けられない! なのに、なのに!	I can't lose! And yet... and yet...!	
+ask_lose_003	ここまでなの?	Is this as far as I go?	
+ask_other_001	準備はできてる? はじめ!	Are you ready? Go!	
+ask_other_001a	準備はできてる?	Are you ready?	
+ask_other_001b	はじめ!	Go!	
+ask_other_002	行くわよ!	Here I come!	
+ask_other_003	まだ立つの? しつこいわね!	Still getting up? You're a stubborn one!	
+ask_other_004	そんな、まだ立つの!?	No way, you're still getting up?!	
+ask_other_005	ちっ! 倒しきれなかったみたいね	Tch! Looks like I didn't finish it off.	
+ask_other_006	活動限界なの!?	My operational limit already?!	活動限界 = operational limit (GLOSSARY.md / story text)
+ask_other_007	まだやれるのに、まだやれるのに…	I can still fight... I can still fight...	
+ask_other_008	まだまだやれるわ!	I've still got plenty left!	
+ask_other_009	このくらいで寝てらんないのよ!	I'm not staying down over this!	
+ask_win_001	もうおしまい?	Finished already?	
+ask_win_002	百億年早いのよ!	Ten billion years too early!	6-model check (large-v2/v3/v3-turbo/medium/anime/kotoba on louder padded clip, 2026-12-22): all six agree
+ask_win_003	これが弐号機の力よ!	That's the power of Unit-02!	
+ask_win_004	はぁ、もうちょっと楽しませてよ	Sigh... Make it a little more fun next time.	
+ev3_win_001			roar, no words
+eva_ex2_001			roar, no words
+eva_ex2_002			roar, no words
+eva_ex_001			roar, no words
+eva_win_001			roar, no words
+gnd_17_002	ネルフは当分閉鎖だ。それに、戦いの被害でヘリはほとんど破壊された	NERV is shut down for now.|The fighting wrecked almost all the helicopters.	
+gnd_17_004	葛城三佐の家を出るのか	You're moving out of Major Katsuragi's place?	三佐 = Major (ADV)
+gnd_17_006	お前はもうエヴァに乗る必要がない。第3新東京市に残る理由はないだろう	You no longer need to pilot Eva.|There's no reason for you to stay in Tokyo-3.	
+gnd_17_009	そうか…	I see...	
+gnd_17_010	私にはまだやるべきことがある	I still have work to do.	
+gnd_17_012	またな	See you.	
+gnd_17_014	シンジ	Shinji.	
+gnd_17_015	元気でな	Take care.	
+gnd_broccoli_001	ブロッコリー	Broccoli.	"joke on Gendo's ""That's what NERV is for"" (そのためのネルフだ); Broccoli = the publisher"
+gnd_broccoli_002	そのためのブロッコリーだ	That's what Broccoli is for.	"joke on Gendo's ""That's what NERV is for"""
+gnd_broccoli_003	そのためのブロッコリーです	That is what Broccoli is for.	polite form of 002
+gnd_other_001	第一種戦闘配備、作戦開始	Level One battle stations! Begin the operation!	第一種戦闘配備 = Level One battle stations
+gnd_other_001a	第一種戦闘配備	Level One battle stations!	
+gnd_other_001b	作戦開始	Begin the operation!	
+gnd_other_002	活動限界だ。下がれ!	Operational limit. Fall back!	
+kel_56_009	戦闘態勢を取れ!	Prepare for battle!	
+kel_58_002	初号機他2機は渚カヲルが相手をしている。お前は参号機を無力化することだけを考えろ	Kaworu Nagisa has Unit-01 and the other two.|You think only of disabling Unit-03.	
+kel_58_004	参号機のパイロットは、ゼーレを裏切りネルフへと寝返った	The pilot of Unit-03 has betrayed SEELE|and gone over to NERV.	
+kel_58_005	こちらの持つ情報を渡すわけにはいかない	We cannot allow the information we hold|to be handed over.	
+kel_58_007	左様	Indeed.	
+kel_67_001	貴様、サードインパクトを発生させるつもりか!?	You! Do you intend to cause Third Impact?!	
+kel_67_003	我々をも手玉に取っておったか、渚カヲル!	So you were playing us for fools as well,|Kaworu Nagisa!	
+kel_other_001	戦闘位置につけ。開始!	Take your battle positions! Begin!	
+kel_other_001a	戦闘位置につけ	Take your battle positions!	
+kel_other_001b	開始!	Begin!	
+kel_other_002	活動限界か。下がれ!	Operational limit? Fall back!	
+kns_46_005	ちょ、ちょっと待ってくれ! 降参だ! 参った!	H-Hold on a second! I give up! You win!	
+kns_46_011	嘘だろ?	You're kidding, right...?	
+kns_46_013	それじゃあ、俺はその人類補完計画とかいうのに加担してたのか?	So I've been helping out with this|Human Instrumentality Project thing...?	
+kns_46_015	あ、あぁ…	Y-Yeah...	
+kns_46_017	ゼーレを…	Take down SEELE...	
+kns_47_002	あんなことがあったばかりだからね	Well, after everything that just happened...	
+kns_47_004	あれはあれでね。でも少し違うよ。僕らがいる場所じゃない	That had its moments. But it's not quite right.|It's not where we belong.	
+kns_47_006	あれ、トウジ、委員長が呼んでるぜ	Hey, Toji, the Class Rep's calling you.	
+kns_47_008	うおー! これは!	Whoa! What's this?!	
+kns_47_010	おーっと、何やら意味深な発言	Whoa-ho! Now that sounds meaningful!	
+kns_47_013	今日もまた良い映像をゲット!	Got some more great footage today!	
+kns_48_007	その声は、トウジか?	That voice... Toji?	
+kns_48_009	何って、世界を平和にするって…	What do you mean? They said|they'd bring peace to the world...	
+kns_51_007b	なんか、キールって人は怪しい感じで好きになれないけど	That Keel guy seems kind of shady.|I don't like him much, but...	
+kns_56_011	ま、まだ立つのかよ!	Y-You're still getting up?!	
+kns_56_013	お、おい! その声!	H-Hey! That voice!	
+kns_56_016	そりゃあこっちのセリフ。ネルフはゼーレを裏切ったらしいじゃないか	I should be asking you that.|I heard NERV betrayed SEELE.	
+kns_56_018	そう思い込んでるだけかもね。ネルフにたぶらかされてさ	Maybe you just think so.|NERV's been leading you on.	
+kns_56_020	なんのことだよ	What are you talking about?	
+kns_56_022	人類補完計画?	The Human Instrumentality Project...?	
+kns_56_024	お前、嘘下手だな。そんなんじゃ全く信じられないし、ネルフに寝返る気にもなれない	You're a lousy liar. I don't buy a word of it,|and I'm not switching to NERV either.	
+kns_56_026	なんだよそれ。人間が一つになる? 意味わかんないよ	What's that supposed to mean?|Humans becoming one? That makes no sense.	
+kns_56_028	トウジ、いい加減にしないと怒るよ	Toji, cut it out or I'll get mad.	
+kns_56_030			groan, no words
+kns_56_032	ったく、わけわかんねえよ。何が本当で、何が嘘なのかなんて、わかるはずないじゃないか	Geez, this makes no sense.|How can I tell what's true and what's a lie?	
+kns_56_033	ちくしょう!	Dammit!	
+kns_57_001	うぅ…眩しい…	Ugh... It's bright...	
+kns_57_004	トウジ、シンジも。ここ、どこだ?	Toji... Shinji, too. Where am I?	
+kns_57_006	ネルフとゼーレは?	What about NERV and SEELE?	
+kns_57_008	そうか。じゃあ、やっぱりトウジの言ってたことは本当だったんだな	I see. So what Toji said was true after all.	
+kns_57_009	悪かったな、迷惑かけて	Sorry for all the trouble.	
+kns_57_011	俺、エヴァになんか乗らなければよかったんだな	I guess I never should've piloted an Eva.	
+kns_57_013	え?	Huh?	
+kns_57_015	ああ、そうだけど…	Yeah, but...	
+kns_57_017	へぇー	Huh...	
+kns_57_018	って、えぇ!?	Wait, what?!	unsure: large-v3/kotoba only heard え?; anime って、ええ! (2.1 s)
+kns_57_021	礼なんて、俺は命令されてやっただけだし	No need to thank me. I just followed orders.	
+kns_57_023	シンジ…	Shinji...	
+kns_57_024	…		silence/breath, no words
+kns_57_025	ありがとう	Thanks.	
+kns_58_001	こいつ、四号機の色違いじゃないか。性能も近いかもな	This is just Unit-04 in a different color...|It's probably about as strong, too.	
+kns_58_003	了解!	Roger!	
+kns_58_006	ちょ、それって、参号機もゼーレのエヴァだったってこと?	Wait, so you're saying Unit-03|was one of SEELE's Evas too?	
+kns_58_008	参号機のパイロット、何考えてるんだよ	The pilot of Unit-03... What were they thinking?	6-model check (large-v2/v3/v3-turbo/medium/anime/kotoba on louder padded clip, 2026-12-22): all six agree, same as story kns_56_008
+kns_58_010	えっ!	Huh?!	
+kns_awake_001	甘く見るなよ!	Don't underestimate me!	
+kns_awake_002	おっしゃあ!	All right!	
+kns_awake_003	逃げないでよね!	Don't you run away now!	
+kns_ex2_001	ドカンと一発!	One big bang!	
+kns_ex2_002	とどめ、いっちゃおうか!	Time for the finishing blow!	
+kns_ex2_003	火薬あるだけ持ってこーい!	Bring all the gunpowder you've got!	
+kns_ex2_004	総長殿、敵を発見しました!	Commander, sir! Enemy sighted!	
+kns_ex2_005	オラオラオラオラオラー!	Take that! And that! And that!	
+kns_ex_001	ほっ!		kiai shout, no words
+kns_ex_002	おりゃ!		kiai shout, no words
+kns_ex_003	当たってくれ!	Come on, hit!	
+kns_ex_004	ポジトロンライフル、行くぜ!	Positron Rifle, here goes!	
+kns_ex_005	バースト! なんちって!	Burst! Heh, just kidding!	
+kns_lose_001	ついてないなぁ…	Just my luck...	
+kns_lose_002	もう少しなのに…	I was so close...	
+kns_lose_003	くそー!	Dammit!	
+kns_lose_004	まだまだ、ってことなのかよ	Guess I'm still not good enough...	
+kns_other_001	それじゃあ、行ってみようか!	Well then, let's give it a go!	
+kns_other_002	準備はいいかな? はじめ!	All set? Go!	
+kns_other_002a	準備はいいかな?	All set?	
+kns_other_002b	はじめ!	Go!	
+kns_other_003	なっ! 活動限界かよ!	What?! Operational limit already?!	
+kns_other_004	くそ! もう少しだったのに!	Dammit! I almost had it!	
+kns_other_005	まだまだ!	Not yet!	
+kns_other_006	次は負けないぞ!	I won't lose next time!	
+kns_other_007	戦線復帰!	Back in the fight!	
+kns_win_001	当然の結果ってね	Just as expected.	
+kns_win_002	負ける要素がないんだよね	There was no way I could lose.	
+kns_win_003	パイロット歴が短いからって、甘く見てもらっちゃ困るよ!	Don't underestimate me just because|I'm new at piloting!	
+kwr_18_001	待っていたよ、シンジ君	I've been waiting for you, Shinji.	
+kwr_18_003	僕が生き続けることが、僕の運命だからだよ。ヒトが滅びてもね	Because to go on living is my fate.|Even if it means the end of humanity.	
+kwr_18_004	だが、このまま死ぬこともできる。生と死は等価値なんだ、僕にとってはね	But I could also die right here. Life and death|are of equal value... to me, at least.	
+kwr_18_005	自らの死、それが僕にとっての絶対的自由なんだ	Dying of my own free will.|For me, that is the one absolute freedom.	
+kwr_18_007	つまり、僕らは戦わなければならないのさ。ヒトかシトか、その生存権のためにね	In other words, we have to fight. For the right|to survive... the Lilin's, or the Angels'.	
+kwr_18_009	さあ、一緒に踊ろう、シンジ君	Come, let us dance together, Shinji.	
+kwr_64_014	思った以上にやるね	You're better than I thought.	
+kwr_64_017	僕は急がなくちゃいけない。君の相手はあの四号機がしてくれるから	I have to hurry.|Unit-04 over there will take care of you.	
+kwr_66_002	何を今さら。僕は使徒ですよ。これは使命です	A bit late to ask that. I'm an Angel.|This is my purpose.	
+kwr_66_004	どう思ってもらおうと結構です。次の瞬間には、ヒトがいない世界ができている	Think what you like. In the next moment,|there will be a world without humans.	
+kwr_66_005	暴走している…そうか、終焉を感じ取り、彼の願いを受け入れたのか	It's gone berserk... I see. It sensed the end,|and accepted his wish.	
+kwr_66_006	まあいい、相手になろう	Very well. I'll be your opponent...	
+kwr_66_007	…思った以上にダメージが大きかったな	...It did more damage than I expected.	
+kwr_66_008	それでも…	Even so...	
+kwr_66_009	ん?	Hm?	
+kwr_66_010	これは、リリス!?	This is... Lilith!	
+kwr_66_011	そうか、そういうことか、リリン	I see. So that's how it is, Lilin...	
+kwr_66_012	だけど、少し甘かった	But you were a little naive...	
+kwr_67_001	戦いはいつも悲しみしか生まない	Battle only ever brings sorrow.	
+kwr_67_002	喜びも怒りも一時のものにすぎない。最後に残るのは、やはり悲しみだ	Joy and anger are only fleeting.|In the end, what remains is sorrow.	
+kwr_67_003	しかし、僕はこの結果を望んだ。これが、僕の望んだ世界	Yet this is the outcome I wished for.|This is the world I wanted.	
+kwr_67_004	誰もが存在するけど、誰も存在しない世界…	A world where everyone exists, yet no one does.	
+kwr_67_005	世界は変わらなければならなかった	The world had to change.	
+kwr_67_006	さあ、見守ろう、この新たな世界を	Come, let us watch over this new world.	
+kwr_67_007	そして願おう。君の魂と再び逢えることを	And let us pray I may meet your soul again.	
+kwr_awake_001	さあ、行くよ	Here I come.	
+kwr_awake_002	本気を出そうか	Shall I get serious?	
+kwr_awake_003	僕の邪魔はさせない!	I won't let you get in my way!	
+kwr_ex2_001	終わりだ!	It's over!	
+kwr_ex2_002	冥府へ案内しよう	Allow me to guide you to the underworld.	
+kwr_ex2_004	この剣、見切れるかい?	Can you see this blade coming?	
+kwr_ex2_005	この技を出させるなんて!	To think you'd make me use this move!	
+kwr_ex2_007	少し遅かったようだね	Looks like you were a little too slow.	
+kwr_ex2_008	好意に値するよ	You're worthy of my grace.	"好意に値する = ""worthy of my grace"" (ADV, episode 24)"
+kwr_ex2_010	見せてあげよう	Let me show you.	
+kwr_ex2_011	さあ、行くよ。アダムの分身、そしてリリンのしもべ	Let's go, Adam's alter ego...|and servant of the Lilin.	アダムの分身 / リリンのしもべ = Adam's alter ego / servant of the Lilin (ADV, episode 24)
+kwr_ex2_012	セカンドチルドレン、少しお借りするよ	Second Child, I'm borrowing this for a bit.	
+kwr_ex2_013	最後は、僕がいただこう	The final blow is mine.	
+kwr_ex2_014	彼女も喜んでいるよ	She's enjoying this too.	
+kwr_ex2_015	さあ、終わりにしよう	Come, let's end this.	
+kwr_ex_001	君の負けだ	You lose.	
+kwr_ex_002	当たれ!	Take this!	
+kwr_ex_003	さあ、行くよ!	Here I come!	
+kwr_ex_004	始めよう	Let's begin.	
+kwr_ex_005	終わりにしよう	Let's end this.	
+kwr_ex_006	これが最後だ	This is the end.	
+kwr_ex_007	一刀!	One stroke...	with ex_008 = 一刀両断 (cut in two with one stroke)
+kwr_ex_008	両断!	...cut in two!	"unsure: all models heard 冗談 (""joke""); taken as 両断, second half of 一刀両断 with ex_007"
+kwr_ex_009	この剣、見切れるかい?	Can you see this blade coming?	
+kwr_ex_010	さあ、踊ろう!	Come, let's dance!	
+kwr_lose_001	死こそ、僕の選んだ答えだ。これでいい	Death is the answer I chose.|This is how it should be.	
+kwr_lose_002	受け入れよう、敗北も、死も…	I accept it... defeat, and death...	
+kwr_lose_003	僕は、こうなることを望んでいたのかもしれない	Maybe this is what I wanted all along.	
+kwr_other_001	さあ、行こうか	Shall we go?	
+kwr_other_002	準備はいいかい? 始め!	Are you ready? Begin.	
+kwr_other_002a	準備はいいかい?	Are you ready?	
+kwr_other_002b	始め	Begin.	
+kwr_other_003	時間をかけすぎたか…	I took too long, it seems...	
+kwr_other_004	活動限界…か	My operational limit... I see.	
+kwr_other_005	さあ、舞台に戻ろう	Now, back to the stage.	
+kwr_other_006	目的を達するまでは…	Not until I've reached my goal...	
+kwr_other_007	本番はこれからだ	The real show starts now.	
+kwr_win_001	僕の使命は、勝利だ	My purpose is victory.	
+kwr_win_002	戦いに勝利も敗北もない	In battle, there is no victory or defeat.	
+kwr_win_003	これを時間の浪費と呼ばずして、何と言えばいいのだろう	If this isn't a waste of time, what is?	
+kwr_win_004	本気で戦えて楽しかったよ	That was fun, fighting for real.	
+mst_10_001	離れて暮らしていた父、碇ゲンドウによって、第3新東京市に呼び出された少年、碇シンジ	Shinji Ikari is summoned to Tokyo-3|by his estranged father, Gendo Ikari.	voiced synopsis = loading picture 101
+mst_10_002	彼はその先で、謎の生命体・使徒と戦うため、汎用人型決戦兵器・人造人間エヴァンゲリオンへの搭乗を命ぜられる	There, he's ordered to pilot Eva, the humanoid|battle weapon, against beings called Angels.	
+mst_10_003	シンジは、父に自分を認めてもらうため、エヴァへと乗り込むのだった	To win his father's approval,|Shinji climbs into the Eva.	
+mst_13_001	今回の使徒は、とんでもない火力の加粒子砲を撃ってくるわ	This Angel fires a particle beam cannon|with incredible firepower.	
+mst_13_003	要するに、ビーム兵器ってことね	In other words, it's a beam weapon.	
+mst_13_004	いい? 相手の砲撃は強力無比よ。当たったら次はないと思って	Listen. Its attack is ridiculously powerful.|If it hits you, there's no second chance.	
+mst_20_001	ファーストチルドレン、綾波レイ	The First Child, Rei Ayanami.	voiced synopsis = loading picture 107
+mst_20_002	使徒出現以前からエヴァのパイロットだった少女	An Eva pilot since before the Angels came.	
+mst_20_003	エヴァに乗るために存在する	She exists to pilot the Eva.	
+mst_20_004	彼女にとって特別な人である、碇ゲンドウのために存在する	She exists for Gendo Ikari, dear to her.	
+mst_20_005	しかし、その息子、碇シンジとの出会いが、彼女を徐々に違う道へと導いていく	But meeting his son, Shinji Ikari,|gradually leads her down a different path.	
+mst_20_006	ゆっくりと…だが、確実に…	Slowly... but surely.	
+mst_23_001	エヴァ全機、戦闘開始位置!	All Evas, to your starting positions!	
+mst_23_002	使徒は本部に向かってきてる。もし到達するようなことがあれば、すべてが終わりよ	The Angel is heading straight for headquarters.|If it reaches us, it's all over.	
+mst_23_003	各個遊撃態勢をとり、戦闘開始からアンビリカルケーブルを切断。1分でケリをつける	Intercept positions; cut your umbilical cables|at the start. We finish this in one minute.	
+mst_23_004	以上が今回の作戦よ	That's the plan this time.	
+mst_23_007	神のみぞ知る	Only God knows.	
+mst_23_009	分かってる。でも、これしか方法がないの。1分間の行動も各自に任せるしかない	I know. But it's the only way.|What you do in that minute is up to each of you.	
+mst_23_011	では、作戦開始!	Begin the operation!	
+mst_30_001	実戦仕様に仕上げられたエヴァンゲリオン弐号機	Evangelion Unit-02, built for real combat.	voiced synopsis = loading picture 113
+mst_30_002	そして、そのパイロットである惣流・アスカ・ラングレー	And its pilot, Asuka Langley Soryu.	
+mst_30_003	ドイツからネルフ本部への移動中、使徒と遭遇してしまう	En route from Germany to NERV HQ,|they run into an Angel.	
+mst_30_004	それを迎え撃つため、アスカは弐号機に乗り込んだ	To meet it, Asuka climbs into Unit-02.	
+mst_30_005	セカンドチルドレンである彼女の物語は、そこから始まる	The story of the Second Child begins there.	
+mst_33_001	エヴァ全機、戦闘開始位置!	All Evas, to your starting positions!	
+mst_33_002	使徒は本部に向かってきてる。もし到達するようなことがあれば、すべてが終わりよ	The Angel is heading straight for headquarters.|If it reaches us, it's all over.	
+mst_33_003	各個遊撃のスタイルをとり、戦闘開始からアンビリカルケーブルを切断。1分でケリをつける	Intercept positions; cut your umbilical cables|at the start. We finish this in one minute.	
+mst_33_004	以上が今回の作戦よ	That's the plan this time.	
+mst_33_007	神のみぞ知る	Only God knows.	
+mst_33_009	分かってる。でも、これしか方法がないの。1分間の行動も各自に任せるしかない	I know. But it's the only way.|What you do in that minute is up to each of you.	6-model check (large-v2/v3/v3-turbo/medium/anime/kotoba on louder padded clip, 2026-12-22): all six agree with the full line
+mst_33_011	では、作戦開始!	Begin the operation!	
+mst_40_001	難病を抱えた妹を持つ少年、鈴原トウジ	Toji Suzuhara, whose sister is gravely ill.	voiced synopsis = loading picture 119
+mst_40_002	彼はフォースチルドレンとしてゼーレに呼び出され、エヴァンゲリオン参号機のパイロットとなった	Summoned by SEELE as the Fourth Child,|he became the pilot of Evangelion Unit-03.	
+mst_40_003	妹の病気を治すための取引である	It was a deal to cure his sister.	
+mst_40_004	だが、トウジは知らなかった	But Toji didn't know...	
+mst_40_005	ゼーレの本当の企みを	SEELE's real scheme.	
+mst_40_006	本当の目的を…	Their true purpose...	
+mst_50_001	鈴原トウジが参号機のパイロットとして決まった頃、相田ケンスケもまた四号機のパイロットとしてゼーレに登録された	When Toji Suzuhara became Unit-03's pilot,|SEELE signed up Kensuke Aida to pilot Unit-04.	voiced synopsis (text differs from loading picture 125)
+mst_50_002	四号機は参号機以上に厳重な体制で機密保持が行われていた	Unit-04 was kept under even tighter secrecy|than Unit-03.	6-model check (large-v2/v3/v3-turbo/medium/anime/kotoba on louder padded clip, 2026-12-22): all six agree
+mst_50_003	それは、世間一般に対してではなく、ネルフを警戒してのものだった	It wasn't the public they were wary of,|but NERV.	
+mst_50_004	碇ゲンドウの不穏な動きが、反乱、あるいは何らかの裏切り行為があってもおかしくはない、という予感を委員会に与えたのだ	Gendo Ikari's moves made the Committee fear|a revolt, or some betrayal, might be coming.	
+mst_50_005	四号機は、来るべきネルフとの全面戦争のために用意された	Unit-04 was made ready|for the coming all-out war with NERV.	6-model check (large-v2/v3/v3-turbo/medium/anime/kotoba on louder padded clip, 2026-12-22): all six agree
+mst_50_006	しかし、ケンスケは何も知らない。知らされていない	But Kensuke knows nothing. He hasn't been told.	
+mst_50_007	戦う相手が友人であることも	That his foes are his friends.	
+mst_50_008	勝利の先に破滅があることも	That beyond victory lies ruin.	
+mst_60_001	渚カヲル	Kaworu Nagisa.	voiced synopsis (text differs from loading picture 131)
+mst_60_002	年齢不明、経歴完全抹消	Age unknown. Past records fully erased.	
+mst_60_003	ゼーレが彼をネルフへと送り込んだのは、	SEELE sent him into NERV	
+mst_60_004	データ改ざんを行うためだった	to tamper with its data,	
+mst_60_005	参号機、四号機の動向、そして新型である乙号機の隠蔽	to track Unit-03 and Unit-04,|and to hide the new Unit-B.	6-model check (large-v2/v3/v3-turbo/medium/anime/kotoba on louder padded clip, 2026-12-22): 5 of 6 (乙号機 heard as オツ号機; large-v3 8号機)
+mst_60_006	彼はうまくネルフのメンバーに溶け込み、任務を完遂した	He blended into NERV smoothly|and completed his mission.	
+mst_60_007	彼のスパイも、そこで終わり	And there, his work as a spy ended.	
+mst_60_008	だが、彼は自分自身の目的を持っている。ゼーレの一員としてのものではなく、	But he has a purpose of his own.|Not as a member of SEELE,	
+mst_60_009	使徒としての目的	but as an Angel.	
+mst_60_010	サードインパクト	Third Impact.	
+mst_60_011	世界の滅亡を…	The end of the world...	
+mst_60_012	それは、ゼーレとネルフの無意味な争いから幕を開けようとしていた	And it was about to begin with a pointless|war between SEELE and NERV.	
+mst_other_001	発進準備、発進!	Prepare to launch! Launch!	
+mst_other_001a	発進準備	Prepare to launch!	
+mst_other_001b	発進!	Launch!	
+mst_other_002	ゲットセット! ファイト!	Get set! Fight!	
+mst_other_002a	作戦準備!	Stand by!	models agree on 作戦準備 although the whole clip 002 says ゲットセット
+mst_other_002b	開始!	Begin!	only the retry pass heard it
+mst_other_003	レディー、ファイト!	Ready... Fight!	
+mst_other_004	作戦準備、開始!	Stand by... Begin!	
+mst_other_004a	作戦準備!	Stand by!	
+mst_other_004b	開始!	Begin!	
+mst_other_005	レディー、ゴー!	Ready... Go!	
+mst_other_006	しぶといわね…	A stubborn one, isn't it...	
+mst_other_007	そんな、まだ立つっていうの!?	No way! It's still getting up?!	
+mst_other_008	いけない! 活動限界よ!	Oh no! Operational limit!	
+rei_13_006	あなたは死なないわ	You won't die.	
+rei_13_008	私が守るもの	I will protect you.	
+rei_23_006	勝算は?	What are our chances?	models heard 塩さん/潮さん; story line is 勝算は?
+rei_27_001	使徒はいなくなった。エヴァもほとんどが廃棄された	The Angels are gone.|Almost all the Evas have been scrapped.	
+rei_27_002	そして、エヴァシリーズの全滅で、ゼーレの企んだ何らかの計画は破綻	And with the Eva Series wiped out,|whatever SEELE was plotting has collapsed.	
+rei_27_003	これで、碇司令の計画が実行されることになる	Now Commander Ikari's plan can be carried out...	
+rei_27_004	でも…	But...	
+rei_27_005	私は、人形じゃない	I am not a doll.	
+rei_27_006	こんなものは、もう必要ない	I don't need this anymore.	
+rei_27_007	私が死んでも、代わりはいない	Even if I die... there is no one to replace me.	
+rei_27_008	私は、私	I am... me.	
+rei_33_006	勝算は?	What are our chances?	models heard 賞さん/称賛; story line is 勝算は?
+rei_awake_001	力が、湧き上がってくる	I feel power welling up inside me.	
+rei_awake_002	目標を全力で排除します	Eliminating the target with full force.	
+rei_awake_003	フィールド、全開!	AT Field, full power!	"Japanese says only フィールド; ""AT Field"" added for clarity"
+rei_ex2_001	そこ!	There!	
+rei_ex2_002	倒してみせる	I will defeat you.	
+rei_ex2_003			shout/laugh, no words
+rei_ex2_004			grunt, no words
+rei_ex2_005			scream, no words
+rei_ex_001	当たって	Hit.	
+rei_ex_002	さようなら	Goodbye.	
+rei_ex_003	私が死んでも、代わりはいるもの	Even if I die, there's someone to replace me.	
+rei_lose_001	私が死んでも、代わりはいるもの	Even if I die, there's someone to replace me.	
+rei_lose_002			0.3 s, no words (Whisper hallucination only)
+rei_lose_003	死ぬのは、怖くない	I'm not afraid to die.	
+rei_other_001	戦闘準備、はじめ	Prepare for battle. Begin.	
+rei_other_001a	戦闘準備	Prepare for battle.	
+rei_other_001b	はじめ	Begin.	
+rei_other_003	零号機、活動限界	Unit-00, operational limit.	only the retry pass heard it
+rei_other_004	エネルギーが…	My power...	
+rei_other_005	零号機、再出撃します	Unit-00, launching again.	6-model check (large-v2/v3/v3-turbo/medium/anime/kotoba on louder padded clip, 2026-12-22): all six agree
+rei_other_006	まだ、やれる	I can still fight.	
+rei_other_007	まだ、倒れられない	I can't fall yet.	
+rei_other_008	任務を続行します	Continuing the mission.	
+rei_othre_002	準備完了。発進します	Ready. Launching.	
+rei_win_001	任務完了	Mission complete.	
+rei_win_002	目標撃破、帰還します	Target destroyed. Returning to base.	
+snj_13_002	加粒子砲?	A particle beam cannon?	
+snj_13_005	次はない。死ぬってことか	No second chance... You mean I'd die.	
+snj_13_007	え?	Huh?	
+snj_17_001	今日は、ヘリじゃないんだね	No helicopter today, huh?	
+snj_17_003	そっか、そうだね	I see... I guess so.	
+snj_17_005			unsure: 1.7 s; models heard only a breath (はっ / H) - maybe a short reply like はい; listen
+snj_17_007	うん	Yeah.	
+snj_17_008	でも、友達とかできたから。アスカもこっちに残るみたいだし	But I've made friends here.|And it looks like Asuka's staying too.	
+snj_17_011	うん	Yeah.	
+snj_17_013	うん	Yeah.	unsure: 0.6 s; うん (anime/kotoba) or just a breath (large-v3 うっ)
+snj_17_016	はぁ…		breath, no words
+snj_17_017	うん、父さんも	Yeah. You too, Father.	
+snj_18_002	カヲル君、どうして?	Kaworu, why...?	
+snj_18_006	何を…カヲル君、何を言ってるのかわからないよ!	What are you... Kaworu,|I don't understand what you're saying!	
+snj_18_008	僕は…	I...	
+snj_23_005	1分…	One minute...	only the retry pass heard words (いっぱい); story line is 1分……
+snj_23_012	行くよ	Here goes.	
+snj_23_013	スタート!	Start!	
+snj_33_005	1分…	One minute...	only the anime model heard words (一般は); story line is 1分……
+snj_33_012	行くよ!	Here goes!	
+snj_33_013	スタート!	Start!	
+snj_57_003	ケンスケ、気分はどう?	How are you feeling, Kensuke?	
+snj_57_007	解決したよ。ゼーレの人類補完委員会は、トウジが…	It's all settled. As for SEELE's|Instrumentality Committee, Toji...	
+snj_57_012	そんなことないよ。ケンスケがいなかったら、僕はいなくなってたかもしれないんだから	That's not true. If it weren't for you, Kensuke,|I might not even be here.	
+snj_57_014	あの球体の使徒、倒したのケンスケだろ?	You beat that ball-shaped Angel, right, Kensuke?	
+snj_57_020	ありがとう、ケンスケ	Thank you, Kensuke.	
+snj_57_022	それでもだよ。助けてもらったのは確かなんだし	Even so. You did save me.	
+snj_awake_001	僕は、負けられないんだ!	I can't lose!	
+snj_awake_002	全力で行くよ!	Going all out!	
+snj_awake_003	フィールド、全開!	AT Field, full power!	"Japanese says only フィールド; ""AT Field"" added for clarity"
+snj_awake_004	戦いは男の仕事!	Fighting is a man's job!	
+snj_ex_001	行くよ!	Here I go!	
+snj_ex_002	当たれ!	Take this!	
+snj_ex_003	落ち着け…	Stay calm...	
+snj_ex_004	今だ!	Now!	
+snj_ex_005	そこだ!	There!	
+snj_lose_001	そ、そんな…	N-No way...	
+snj_lose_002	誰か助けてよ… 父さん…	Somebody help me... Father...	
+snj_lose_003	こんなはずじゃ…	This wasn't supposed to happen...	
+snj_other_001	みんな、行くよ! スタート!	Everyone, let's go! Start!	
+snj_other_001a	みんな、行くよ!	Everyone, let's go!	
+snj_other_001b	スタート!	Start!	
+snj_other_002	逃げちゃダメだ、逃げちゃダメだ…	I mustn't run away... I mustn't run away...	"逃げちゃダメだ = ""I mustn't run away"" (ADV)"
+snj_other_003	行くぞ!	Let's go!	
+snj_other_004	エネルギー切れ…	Out of power...	
+snj_other_005	そんな! 活動限界!	No! Operational limit!	
+snj_other_006	僕はまだ戦える…	I can still fight...	
+snj_other_007	逃げちゃダメだ!	I mustn't run away!	
+snj_other_008	まだ、まだやれるよ!	I can still keep going!	
+snj_win_001	僕だって、やるときはやるんだ!	When it counts, even I can come through!	
+snj_win_002	はぁ、どうにかなったかな?	Phew... I think I made it.	
+snj_win_003	初号機、任務完了しました	Unit-01, mission complete.	
+top_awake_001	今こそ、炎になる!	Now I become a blaze!	炎 = blaze (Gunbuster glossary, Coach's fire teachings)
+top_awake_002	行くわよ。準備はよくって?	Let's go. Are you ready?	
+top_awake_003	はい、お姉さま!	Yes, Onee-sama!	
+top_awake_004	行くわ!	Here I go!	
+top_awake_005	覚悟なさい!	Prepare yourself!	
+top_ex2_001	当たれー!	Take this!	
+top_ex2_002	当たって!	Hit!	
+top_ex2_003	お姉さま、あれを使うわ!	Onee-sama, let's use that!	
+top_ex2_004	ええ、よくってよ!	Yes, very well!	
+top_ex2_005			scream, no words
+top_ex2_006	スーパー!	Super...	with ex2_007/008 = Super Inazuma Kick (Gunbuster glossary)
+top_ex2_007	プラズマー!	Plasma...	6-model check (large-v2/v3/v3-turbo/medium/anime/kotoba on louder padded clip, 2026-12-22): all six hear プラズマ (not イナズマ); kept as heard
+top_ex2_008	キーック!	Kick!	
+top_ex2_009	これが私たちの力よ!	This is our power!	
+top_ex2_010	私たちを甘く見ないでくださる?	Kindly don't underestimate us!	
+top_ex_001	必殺!	Finishing move!	
+top_ex_002	これを受けてみなさい!	Try taking this!	
+top_ex_003	プラズマビーム!	Plasma Beam!	6-model check (large-v2/v3/v3-turbo/medium/anime/kotoba on louder padded clip, 2026-12-22): all six agree
+top_ex_004	チャンスよ!	Now's our chance!	
+top_ex_005	はい、お姉さま!	Yes, Onee-sama!	
+top_ex_006	私たちの力、思い知って!	Feel our power!	
+top_ex_007	私たちの力はこんなもんじゃないんだから!	That's not all we've got!	
+top_lose_001	ごめんね	I'm sorry...	
+top_lose_002	コーチ、ごめんなさい	Coach, I'm sorry.	
+top_lose_003	コーチ…	Coach...	unsure: models heard ごち / ゴッチ (1.1 s); taken as コーチ like lose_002
+top_win_001	炎となった私たちは、無敵よ!	Now that we're a blaze, we're invincible!	
+top_win_002	努力が足りなくてよ	You need to work harder.	
+tuj_46_006	なんや、骨のないやっちゃ…って、ちょっ…お前、ケンスケか!?	What a wimp... Wait a sec...|Kensuke, is that you?!	
+tuj_46_008	お前、何しとんねん! ゼーレが何しようとしてるか、わかってんのか!?	What're you doin'?!|Do you know what SEELE's tryin' to do?!	
+tuj_46_010	かーっ! お前、騙されとんねん。ゼーレはなぁ…	Argh! They're foolin' you!|Listen, SEELE's gonna...	
+tuj_46_012	ここで嘘つけるほど、ワイは強ない	I ain't tough enough|to lie at a time like this...	
+tuj_46_016	この辺は、センセや惣流に任せておいて大丈夫や。俺らはゼーレを潰しに行く	We can leave things here to Shinji and Soryu.|You and me are gonna go take down SEELE.	
+tuj_46_018	ああ、それで全部終わりや	Yeah... Then it's all over.	
+tuj_46_019	あのジイさんたちに後悔させたんねん。馬鹿なこと考えなよかった、ってな	We'll make those old geezers sorry they|ever came up with somethin' so stupid.	
+tuj_47_001	まあ、なんだかんだ言って、平和ってもんはええなあと思うわ	Y'know, when all's said and done,|peace ain't half bad.	
+tuj_47_003	エヴァ乗ってドンパチやっとんのも、最初は面白かってんけど	Fightin' in an Eva was fun at first, but...	
+tuj_47_005	そういうこっちゃな	That's about the size of it.	
+tuj_47_007	ん?	Hm?	
+tuj_47_009	あ、この前に約束してたやつか。で、でも、何も教室で渡さんでも	Oh, that thing you promised me.|B-But ya didn't have to give it to me in class!	
+tuj_47_011	お前、ちょっと黙っとれ!	You, shut up for a sec!	
+tuj_47_012	あ、すまんな、ありがとう。ありがたくいただくわ	Oh, uh, thanks. I'll be sure to enjoy it.	
+tuj_48_001	白いエヴァのパイロット! 聞こえてんなら返事せえや!	Hey, pilot of the white Eva!|If you can hear me, answer!	
+tuj_48_002	ちっ、こっちとの回線切っとんのか	Tch, he cut off the line to me, huh.	
+tuj_48_003	まあ、ええわ。どうせ話しても分からんやろしな	Whatever... He probably wouldn't get it|even if I talked to him.	
+tuj_48_004	考え方が違いすぎる	We think too different...	
+tuj_48_014	へこむなや。まだ間に合う	Don't get down on yourself. It ain't too late.	
+tuj_56_012	コラ! 回線開かんかい!	Hey! Open up the line!	
+tuj_56_014	お前、ケンスケか?	Is that you, Kensuke?	
+tuj_56_015	お前、何しとんねん! ゼーレが何しようとしてるか、分かっとんのか!?	What're you doin'?!|Do you know what SEELE's tryin' to do?!	
+tuj_56_017	まあ、表向きはそう見えるかもしれんな。ワイはワイの意志でゼーレを出たんや	On the surface, maybe it looks that way.|I left SEELE 'cause I chose to.	
+tuj_56_019	お前、何も知らんのか? ゼーレの目的も、その先に何があるのかも	You don't know nothin'?|What SEELE's after, or what comes after that?	
+tuj_56_021	なら、聞かせたるわ!	Then I'll tell ya!	
+tuj_56_023	騙されとったんや。ワイもお前も	We got tricked. Me and you both.	
+tuj_56_025	アホ! こんな時に嘘ついてどないすんねん!	Idiot! Why would I lie at a time like this?!	
+tuj_56_027	ケンスケ、信じてくれや。ワイはあのキールってジジイから聞いてんねんぞ!	Kensuke, believe me!|I heard it from that old geezer Keel himself!	
+tuj_56_029	このドアホが!	You total idiot!	
+tuj_56_031	そこで伸びとれ! あとはワイだけでケリつけたる!	Stay down there! I'll finish this myself!	
+tuj_57_002	おお、気づいたか	Hey, you're awake.	
+tuj_57_005	病院や。お前、ワイにぶん殴られて、3日間伸びっぱなしやったんや	The hospital. I clobbered ya,|and you've been out cold for three days.	
+tuj_57_010	ええやんか。終わったことや	Forget it. It's all over now.	
+tuj_57_016	お前、ほんまに何も知らされてないんやな。シンジは初号機のパイロットや	You really weren't told nothin', huh?|Shinji's the pilot of Unit-01.	
+tuj_57_019	ほんま、無知やね	Man, you really are clueless.	
+tuj_64_015	はぁ、はぁ…何やこいつ、攻撃が全部打たされてる感じや	Huff... huff... What's with this guy?|It's like he's makin' me throw every punch.	
+tuj_64_016	今度は何や? 白いエヴァ?	What now...? A white Eva?	the story text has 銀色 (silver); the voice says 白い (white)
+tuj_awake_001	エンジンかかってきたでー!	My engine's revvin' now!	
+tuj_awake_002	そろそろスパートや!	Time to kick it into high gear!	
+tuj_awake_003	さて、いっちょもんだるか!	Time to give ya a real workout!	
+tuj_ex2_001	歯ぁ食いしばっとき!	Grit your teeth!	
+tuj_ex2_002	これでしまいや!	That's the end of ya!	
+tuj_ex2_003	これがワイのとっておきや!	Here's my secret weapon!	
+tuj_ex2_004	そらそらそら!	Take that! And that! And that!	
+tuj_ex2_005	まだ倒れんといてや!	Don't fall down on me yet!	
+tuj_ex2_006	おまけや! とっとき!	Here's a bonus! Keep it!	
+tuj_ex2_007	これで終わりや!	This ends it!	
+tuj_ex_001	これでどうや!	How about this?!	unsure: models heard これでどうぞ / これでだよ; Kansai これでどうや assumed
+tuj_ex_002	大人しゅうしとき!	Just sit tight!	6-model check (large-v2/v3/v3-turbo/medium/anime/kotoba on louder padded clip, 2026-12-22): large-v3 おとなしゅうしとき, others close
+tuj_ex_003	一撃必殺!	One blow, one kill!	
+tuj_ex_004	行くでー!	Here I come!	
+tuj_ex_005	おりゃああ!		kiai shout, no words
+tuj_ex_006	ワイの拳、受けてみぃ!	Try takin' my fist!	
+tuj_ex_007	受けてみぃ、ワイの鉄拳を!	Eat my iron fist!	
+tuj_lose_001	あかん! もうダメや!	No good! I'm done for!	
+tuj_lose_002	嘘やろ…	No way...	
+tuj_lose_003	こんなところで、負けられへんのに…	I can't lose here, of all places...	
+tuj_other_001	ほな、行きまっせ! 始めや!	Alright, here I come! Let's start!	
+tuj_other_001a	ほな、行きまっせ!	Alright, here I come!	
+tuj_other_001b	始めや!	Let's start!	
+tuj_other_002	ほな、行きますかいな!	Well, shall we get goin'?	
+tuj_other_003	ちっ、エネルギー切れかいな!	Tch, outta power?!	
+tuj_other_004	もうちょいやったのに! ちくしょう!	I almost had it! Dammit!	
+tuj_other_005	ちくしょう! リベンジや!	Dammit! I'll get my revenge!	
+tuj_other_006	まだや! まだいけるで!	Not yet! I can still go!	
+tuj_other_007	万倍にして返したる!	I'll pay ya back ten thousand times over!	unsure: anime 万倍にして返したる, others 満杯にして返したら; 万倍 assumed
+tuj_win_001	一丁上がりや!	And that's that!	
+tuj_win_002	おいおい、これで終わりかいな	Hey, hey, that's all ya got?	
+tuj_win_003	鈴原トウジ、ここにありや!	Remember the name: Toji Suzuhara!	
+tuj_win_004	ワイにケンカ売るなら、もうちょっと鍛えてこんかい!	If you wanna pick a fight with me,|go train some more first!	

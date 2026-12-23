@@ -1,0 +1,97 @@
+# staff sheet of the script workbook, English only (written by tools/script.py)
+str#0	Cast
+str#1	Shinji Ikari
+str#2	Megumi Ogata
+str#3	Rei Ayanami
+str#4	Megumi Hayashibara
+str#5	Asuka Langley Soryu
+str#6	Yuko Miyamura
+str#7	Toji Suzuhara
+str#8	Tomokazu Seki
+str#9	Kensuke Aida
+str#10	Tetsuya Iwanaga
+str#11	Kaworu Nagisa
+str#12	Akira Ishida
+str#14	Misato Katsuragi
+str#15	Kotono Mitsuishi
+str#16	Gendo Ikari
+str#17	Fumihiko Tachiki
+str#18	Keel Lorenz
+str#19	Mugihito
+str#20	Noriko
+str#21	Noriko Hidaka
+str#22	Kazumi
+str#23	Rei Sakuma
+str#26	Development
+str#27	Executive Producer
+str#28	Takaaki Kidani
+str#29	Producer
+str#30	Ryosuke Hiramitsu
+str#31	Assistant Producer
+str#32	Kazumi Ueda
+str#35	Director
+str#36	Natsuki Nishimura
+str#37	Assistant Director
+str#38	Satoshi Takayashiki
+str#39	Art Director
+str#40	Takami Kubo
+str#41	Graphics Lead
+str#42	Han-min Bae
+str#45	Planning
+str#46	Kenji Tokita
+str#47	Kensuke Yokoyama
+str#48	Hitoshi Yanagida
+str#49	Toshio Nakamura
+str#50	Koichiro Kamikura
+str#54	Programming
+str#55	Natsuki Nishimura
+str#56	Shogo Yamashita
+str#57	Kumiko Nakano
+str#59	Design
+str#60	Han-min Bae
+str#61	Franky Pun
+str#62	Atsushi Kudo
+str#63	Shinya Komaki
+str#64	Taichi Saito
+str#65	Shinya Nakabayashi
+str#66	Akiko Marufuji
+str#67	Kaori Nishii
+str#69	Design
+str#70	Ryoko Hirai
+str#71	Sho Hirai
+str#72	Yukio Furuya
+str#73	Kanako Kobayashi
+str#74	Yuki Hosokawa
+str#75	Yasuhiro Akimoto
+str#78	Illustration
+str#79	Management
+str#80	Katsutoshi Shimizu (Kawamoto Sangyo)
+str#81	Key Art
+str#82	Takuya Higuchi (Kawamoto Sangyo)
+str#83	Music
+str#84	Soundtec Inc.
+str#85	Voice Direction
+str#86	Hideyuki Tanaka
+str#87	Mixing
+str#88	Naofumi Jinbo
+str#89	Recording Studio
+str#90	Studio DOA
+str#91	Casting Assistance
+str#92	Megumi Toyama
+str#93	Sound Production
+str#95	Quality Control
+str#96	Yoshiyuki Takahashi
+str#97	Junya Fujii
+str#98	Debugging
+str#99	Takuro Matsuda
+str#100	Toshiki Suzuki
+str#101	Satoshi Obuchi
+str#102	Shigetaro Taguchi
+str#103	Takao Ikeda
+str#104	Ryosuke Nozaki
+str#107	Concept, Original Story & Supervision
+str#108	GAINAX
+str#109	Development
+str#110	Headlock
+str#111	Production
+str#112	Broccoli

@@ -1,0 +1,19 @@
+# Game data and anything extracted from it: never in git
+*.iso
+*.ISO
+*.bin
+*.BIN
+*.cue
+*.chd
+*.xdelta
+work/
+captures/
+out/
+test_*/
+release/
+script/*.xlsx
+# third-party program (MAME chdman), not ours to publish
+tools/ext/
+# Python / misc
+__pycache__/
+*.pyc

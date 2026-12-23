@@ -1,0 +1,139 @@
+# system sheet of the script workbook, English only (written by tools/script.py)
+sys#0	There is no memory card (PS2)\ninserted in %m.
+sys#1	There is no memory card (PS2)\ninserted in %m.\nTo create save data,\nat least %s KB of free space is needed.\n\nStart the game anyway?
+sys#2	The memory card (PS2) in %m\ndoes not have enough free space.\nTo create save data,\nat least %s KB of free space is needed.\n\nStart the game anyway?
+sys#3	The memory card (PS2) in %m\ndoes not have enough free space.\nTo create save data,\nat least %s KB of free space is needed.\n\nQuit without saving?
+sys#4	Failed to write the data.
+sys#5	Saving data...\n\nDo not remove the memory card (PS2)\nfrom %m\nor switch off the power.
+sys#6	Save complete.
+sys#7	The memory card (PS2)\ninserted in %m\nhas no save data for\n"Neon Genesis Evangelion: Battle Orchestra".\n\nCreate new save data?
+sys#8	The memory card (PS2)\ninserted in %m already has save data for\n"Neon Genesis Evangelion: Battle Orchestra".\n\nOverwrite the save data?
+sys#9	The memory card (PS2)\ninserted in %m\nmay have been changed.\n\nSave anyway?
+sys#10	Resume saving?
+sys#11	Formatting...\n\nDo not remove the memory card (PS2)\nfrom %m\nor switch off the power.
+sys#12	Format complete.
+sys#13	Failed to format.
+sys#14	The memory card (PS2) in %m\nis not formatted.\n\nFormat it now?
+sys#15	This will stop formatting\nand cancel the save.\n\nIs that OK?
+sys#16	Failed to load the save data.\n\nThe save data may be corrupted.
+sys#17	Loading save data...\n\nDo not remove the memory card (PS2)\nfrom %m\nor switch off the power.
+sys#18	Load complete.
+sys#19	Loading save data will erase\nyour current progress.\nLoad anyway?
+sys#20	Failed to delete the save data.
+sys#21	Deleting save data that may be\ncorrupted...\n\nDo not remove the memory card (PS2)\nin %m\nor switch off the power.
+sys#22	The save data that may have been\ncorrupted has been deleted.
+sys#23	Delete the save data that may be\ncorrupted?
+sys#24	Stop saving?
+sys#25	There is no save data for\n"Neon Genesis Evangelion: Battle Orchestra"\non the memory card (PS2)\nin %m.
+sys#26	Change the sound settings.
+sys#27	Change each player's vibration setting.
+sys#28	Change each player's button settings.
+sys#29	Change the save data settings.
+sys#30	Leave the settings.
+sys#31	Choose the sound output.
+sys#32	Set the music volume.
+sys#33	Set the sound effects volume.
+sys#34	Set the character voice volume.
+sys#35	Restore the default volume settings.
+sys#36	Leave the volume settings.
+sys#37	Change Player 1's vibration setting.
+sys#38	Change Player 2's vibration setting.
+sys#39	Change Player 3's vibration setting.
+sys#40	Change Player 4's vibration setting.
+sys#41	Restore the default vibration settings.
+sys#42	Leave the vibration settings.
+sys#43	Change Player 1's button settings.
+sys#44	Change Player 2's button settings.
+sys#45	Change Player 3's button settings.
+sys#46	Change Player 4's button settings.
+sys#47	Leave the button configuration.
+sys#48	Change the button used to attack.
+sys#49	Change the button used for special moves.
+sys#50	Change the button used for unblockable attacks.
+sys#51	Change the button used to jump.
+sys#52	Change the button used to guard.
+sys#53	Change the button used for super moves.
+sys#54	Change the button used for awakening moves.
+sys#55	Restore the default button settings.
+sys#56	Leave the button settings.
+sys#57	Load saved data.
+sys#58	Save your data.
+sys#59	Change the save data settings.
+sys#60	Restore the default save data settings.
+sys#61	Leave the save data settings.
+sys#62	When your HP reaches zero, the game is over.\nThe last player standing wins.
+sys#63	The player with the most points wins. Without a point\nlimit, the time limit cannot be set to ∞.
+sys#64	The player who deals the most damage\nwithin the time limit wins.
+sys#65	Number of lives. With 1, when your HP reaches\nzero once, you use a life and recover fully.
+sys#66	Set the time limit.
+sys#67	Choose the damage multiplier.
+sys#68	Choose whether item boxes appear.
+sys#69	The game ends when someone reaches\nthe number of points set here.
+sys#70	Confirm the rule settings.
+sys#71	Leave Rumble Mode and return to the title screen.
+sys#72	Highlight Unit-01 and confirm while holding L1\nto select Berserk Unit-01.
+sys#73	Highlight Unit-00 and confirm while holding L1\nto select Unit-00 (modified).
+sys#74	Highlight Unit-03 and confirm while holding L1\nto select Bardiel.
+sys#75	The Mass Production Evangelions can now be used.
+sys#76	Evangelion Unit-B can now be used.
+sys#77	Ramiel can now be used.
+sys#78	Gaghiel can now be used.
+sys#79	Israfel can now be used.
+sys#80	Sahaquiel can now be used.
+sys#81	Leliel can now be used.
+sys#82	Zeruel can now be used.
+sys#83	GB-star can now be used.
+sys#84	Tokyo-3 (Night) can now be selected.
+sys#85	Command Room can now be selected.
+sys#86	SEELE Room can now be selected.
+sys#87	Submerged City (Day) can now be used.
+sys#88	Central Dogma can now be used.
+sys#89	Shinji's voices can now be played.
+sys#90	Rei's voices can now be played.
+sys#91	Asuka's voices can now be played.
+sys#92	Misato's voices can now be played.
+sys#93	Toji's voices can now be played.
+sys#94	Kensuke's voices can now be played.
+sys#95	Kaworu's voices can now be played.
+sys#96	Gendo's voices can now be played.
+sys#97	Keel's voices can now be played.
+sys#98	"Soul's Refrain" can now be played.
+sys#99	The ending theme can now be played.
+sys#100	The character select theme can now be played.
+sys#101	The character select theme can now be played.
+sys#102	The story theme can now be played.
+sys#103	The Tokyo-3 (Day) theme can now be played.
+sys#104	The Tokyo-3 (Night) theme can now be played.
+sys#105	The NERV HQ / Command Room theme can now be played.
+sys#106	The GeoFront theme can now be played.
+sys#107	The Aircraft Carrier theme can now be played.
+sys#108	The SEELE Room theme can now be played.
+sys#109	The Submerged City (Day) theme can now be played.
+sys#110	The Submerged City (Dusk) theme can now be played.
+sys#111	The Central Dogma theme can now be played.
+sys#112	The Shop & Gallery theme can now be played.
+sys#113	Soul's Refrain
+sys#114	Flight to the Future
+sys#115	Each One's Reason to Fight
+sys#116	Story (Normal)
+sys#117	A Bad Dream Laughs Beside You
+sys#118	Story (Calm)
+sys#119	What Must Be Protected
+sys#120	What Does the Blue Moon Say?
+sys#121	The End of Life
+sys#122	Victory Whispers
+sys#123	What Do You Fight For?
+sys#124	Whirlpool of Fate
+sys#125	High in the Heavens
+sys#126	Frozen Time
+sys#127	At the End of the Continuing World
+sys#128	Eva Graveyard
+sys#129	After the Battle / Early Afternoon
+sys#130	Shinji Ikari became the pilot\nof Evangelion Unit-01.\nThe fighting makes the boy grow.
+sys#131	Gendo Ikari was everything to her.\nBut the arrival of Shinji Ikari\nbrings a great change in her...
+sys#132	Carrying a painful past,\nthe girl fights for her own pride.\nHer story begins on the open sea.
+sys#133	Toji Suzuhara, the boy who pilots\nUnit-03 because of a deal...\nThen he learns of Instrumentality...
+sys#134	Kensuke Aida, now the pilot of the\nEvangelion he always dreamed of.\nWhat will he see in battle...?
+sys#135	The Seventeenth Angel, Tabris.\nHe plots to use SEELE and NERV's\nstruggle to achieve his own goal.
+sys#136	Evangelion Unit-A can now be used.
+sys#137	Jet Alone can now be used.
