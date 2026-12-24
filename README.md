@@ -5,6 +5,8 @@ This is an English fan translation of *Shinseiki Evangelion: Battle Orchestra* (
 **shadwolf-labs**. The game is a brawler in which Evas and Angels fight it out, with a fully voiced story mode
 for Shinji, Rei, Asuka, Toji, Kensuke and Kaworu, and Noriko and Kazumi of *Gunbuster* as guests.
 
+**Also known as:** Evangelion: Battle Orchestra. **Platform:** PlayStation 2 (PS2).
+
 **Current version: 1.0** (22 December 2026). Download it from [Releases](../../releases/latest).
 
 ## Screenshots
